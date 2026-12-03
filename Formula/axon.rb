@@ -5,13 +5,13 @@
 class Axon < Formula
   desc "Build, deploy and operate app clusters on Docker Compose or Kubernetes from one descriptor"
   homepage "https://github.com/arshpreetsingh134/axon"
-  version "0.9.0"
+  version "0.9.1"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/arshpreetsingh134/axon/releases/download/v0.9.0/axon_0.9.0_darwin_amd64.tar.gz"
-      sha256 "a2cc02798f8bf23b859a5f75414626b958a3e7d4bcb637f42fdec7770e97498b"
+      url "https://github.com/arshpreetsingh134/axon/releases/download/v0.9.1/axon_0.9.1_darwin_amd64.tar.gz"
+      sha256 "07467a699ca3ef465b6ba8f54c3306fe3a346132e70cbb8d80e5406084ff6913"
 
       define_method(:install) do
         bin.install "axon"
@@ -21,8 +21,8 @@ class Axon < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/arshpreetsingh134/axon/releases/download/v0.9.0/axon_0.9.0_darwin_arm64.tar.gz"
-      sha256 "4d9ef8a1e5dfad2be4adf5421525cabf96c0742e8d8c1c472fb001e4415dc7b3"
+      url "https://github.com/arshpreetsingh134/axon/releases/download/v0.9.1/axon_0.9.1_darwin_arm64.tar.gz"
+      sha256 "acaa92f9f6dd86c97712f1a14359054097c0e949831423c5ccaab471b31d9840"
 
       define_method(:install) do
         bin.install "axon"
@@ -35,8 +35,8 @@ class Axon < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/arshpreetsingh134/axon/releases/download/v0.9.0/axon_0.9.0_linux_amd64.tar.gz"
-      sha256 "b5e12868da47642b9cb0bdc1505c0fb82f29d6fab4dc5143b5da19a969c80b4c"
+      url "https://github.com/arshpreetsingh134/axon/releases/download/v0.9.1/axon_0.9.1_linux_amd64.tar.gz"
+      sha256 "368107f758aa04aa5527965816522c144b4e942a9ed03d509fe0982bb3820838"
       define_method(:install) do
         bin.install "axon"
         bash_completion.install "completions/axon.bash" => "axon"
@@ -45,8 +45,8 @@ class Axon < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/arshpreetsingh134/axon/releases/download/v0.9.0/axon_0.9.0_linux_arm64.tar.gz"
-      sha256 "d5b6faea7f275b7ef5339316a991aaf62258aa7552a9c2978a56f5a1ed98f7c1"
+      url "https://github.com/arshpreetsingh134/axon/releases/download/v0.9.1/axon_0.9.1_linux_arm64.tar.gz"
+      sha256 "7866f6cebd5a931b026b1b669d65d936d6377e450eca3eafa73fd6194f371336"
       define_method(:install) do
         bin.install "axon"
         bash_completion.install "completions/axon.bash" => "axon"
